@@ -69,4 +69,9 @@ i had to add -usedeviceauthentication because you have to sign in as the admin a
 
 <img width="920" height="161" alt="image" src="https://github.com/user-attachments/assets/963ca3cf-82fe-47ad-b557-6b8ce5c2cb24" />
 
+# Update multiple users and verify 
 
+<img width="828" height="102" alt="image" src="https://github.com/user-attachments/assets/c6783c19-2d6e-43c2-b48f-def6255862bb" />
+
+
+<img width="1127" height="129" alt="image" src="https://github.com/user-attachments/assets/3ca4b3aa-3798-44be-8c9b-ca69f24109d0" />
