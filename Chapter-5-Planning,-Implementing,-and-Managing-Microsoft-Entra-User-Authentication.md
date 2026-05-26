@@ -187,5 +187,35 @@ Go to Intune Dashboard
 
 **Finally set up kerberos in intune if you have additional VM device**
 
+# Configuring Certificate Based Authentication
+
+**Certificate Authorities in search**
+
+<img width="1307" height="298" alt="image" src="https://github.com/user-attachments/assets/7ab16377-e0e4-41b5-9c51-f8fc17fd9291" />
+
+**For lab purposes, I created a self-signed certificate in Powershell**
+
+<img width="1070" height="486" alt="image" src="https://github.com/user-attachments/assets/a7382dce-e74d-471b-af03-994ae1c23bf2" />
+
+
+<img width="1795" height="646" alt="image" src="https://github.com/user-attachments/assets/f9805052-c5c1-4db4-9eb8-7043a0d7876f" />
+
+<img width="776" height="1229" alt="image" src="https://github.com/user-attachments/assets/a531cc48-085e-48b7-bafe-f903e9c6a04f" />
+
+## Update entra connect - Sync rules editor on VM
+
+<img width="1208" height="983" alt="image" src="https://github.com/user-attachments/assets/1861ebb6-eae1-4e53-b1d5-b0dc3153b131" />
+
+<img width="350" height="694" alt="image" src="https://github.com/user-attachments/assets/3ebaee57-81b2-4f85-84e0-150571d3edbf" />
+
+<img width="1371" height="908" alt="image" src="https://github.com/user-attachments/assets/7694fae5-1ec7-4bed-bb7f-e60a4d2db47b" />
+
+<img width="551" height="258" alt="image" src="https://github.com/user-attachments/assets/af5345d9-fdee-4a35-9967-0f79f5189d08" />
+
+<img width="692" height="242" alt="image" src="https://github.com/user-attachments/assets/b79a592d-7f7c-4bfd-b707-60a52db369fa" />
+
+
+
+
 
 
