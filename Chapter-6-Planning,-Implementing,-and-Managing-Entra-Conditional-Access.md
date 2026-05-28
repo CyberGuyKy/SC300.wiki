@@ -11,4 +11,9 @@
 
 # Intune
 
+**Add That Intune Admin role!**
+
+<img width="1260" height="1090" alt="image" src="https://github.com/user-attachments/assets/3a4c550d-97ed-4987-8d7d-ac13f5830201" />
+
+
  
