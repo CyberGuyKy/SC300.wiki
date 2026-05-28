@@ -9,11 +9,12 @@
 
 **If this policy has certain requirements around the type of device or whether the device is in compliance with companies security polices, these device policies and restrictions need to be configured via Microsoft Intune**
 
-# Intune
 
-**Add That Intune Admin role!**
+# Create New policy from template
 
-<img width="1260" height="1090" alt="image" src="https://github.com/user-attachments/assets/3a4c550d-97ed-4987-8d7d-ac13f5830201" />
+<img width="1886" height="1020" alt="image" src="https://github.com/user-attachments/assets/a8ea4e6c-c70d-4a16-a8a0-250a999673a3" />
 
 
- 
+**These address common security concerns within an organization**
+
+<img width="1995" height="1292" alt="image" src="https://github.com/user-attachments/assets/790b28de-c0bf-4b61-a3cf-9fdcb84daab1" />
